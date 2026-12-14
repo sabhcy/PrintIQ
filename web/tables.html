@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Private PrintIQ table editor design preview."><title>PrintIQ | Data &amp; Settings</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./tables.css"><script defer src="./table-data.js"></script><script defer src="./folder.js"></script><script defer src="./tables.js"></script></head>
+<body><header><strong>PrintIQ</strong><nav class="topnav" aria-label="Workspace"><a href="./">New Quote</a><a href="./tables.html" aria-current="page">Data &amp; Settings</a></nav><span>Private online workspace</span></header>
+<main><div class="intro"><div><p class="eyebrow">WORKSPACE DATA</p><h1>Data &amp; Settings</h1><p>Review and edit the tables behind your quotes.</p></div></div>
+<div class="notice connection"><div><strong id="connectionTitle">Private PrintIQ workspace</strong><p id="connectionNote">Loading your saved tables…</p></div><div class="actions"><button type="button" class="primary" id="connectFolder">Retry workspace</button><button type="button" id="refreshFolder" hidden>Refresh CSVs</button><button type="button" id="disconnectFolder" style="display:none" hidden>Disconnect</button></div></div>
+<details class="team-panel" id="teamPanel" hidden><summary>Team access</summary>
+<p class="muted">Set Editor or Viewer for an approved collaborator. This sets their workspace role only; the private Site still needs to grant them access separately. No invitation is sent by this form.</p>
+<form id="teamForm" class="filters"><label>ChatGPT account email<input type="email" id="teamEmail" required placeholder="name@example.com"></label><label>Role<select id="teamRole"><option value="viewer">Viewer</option><option value="editor">Editor</option></select></label><button class="primary" id="teamSave" type="submit">Save role</button></form>
+<div id="teamList"></div><p class="muted" id="teamNote" aria-live="polite"></p>
+</details><div class="table-shell">
+<nav id="datasets" class="tabnav" aria-label="Data tables"></nav>
+<section id="workspace" aria-labelledby="tableTitle">
+<div class="headrow"><div><h2 id="tableTitle">Materials</h2><p class="muted" id="tableDescription"></p></div>
+<div class="actions"><button type="button" id="importBtn">Import CSV</button><button type="button" id="exportBtn">Download CSV</button><button class="primary" type="button" id="addRow">Add row</button></div></div>
+<input type="file" id="inputFile" accept=".csv,text/csv" hidden>
+<p class="muted scope" id="sourceLabel"></p>
+<div class="filters"><label>Search rows<input id="search" type="search" placeholder="Name, SKU, colour…"></label><label id="statusWrap">Availability<select id="statusFilter"><option value="">All statuses</option><option>in use</option><option>new</option><option>used fully</option><option value="_blank">Not set</option></select></label></div>
+<p id="feedback" class="muted" aria-live="polite"></p>
+<div id="materialNote" class="tip">Set a spool to <strong>Used fully</strong> to hide it from new quotes without removing its record.</div>
+<form id="editor" class="editor" hidden><div class="headrow"><h3 id="editTitle">Edit row</h3><button id="closeEditor" type="button">Cancel</button></div><div class="editor-grid" id="formInputs"></div><details id="moreFields"><summary>More columns</summary><div class="editor-grid" id="advancedInputs"></div></details><p id="formError" class="error" role="alert"></p><button class="primary" type="submit">Save row</button></form>
+<div id="quoteSnapshot" class="tip" hidden></div><div class="row-tools"><span id="schemaCount" class="muted"></span><div class="actions"><button type="button" id="editSelected" disabled>Edit selected row</button><button type="button" class="danger" id="deleteSelected" disabled>Delete selected row</button></div></div><div class="tablebox" tabindex="0" aria-label="CSV columns, scroll horizontally"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+<div class="headrow bottom"><small id="rowCount"></small><button class="quiet" id="resetTable" type="button" hidden>Reset to sample data</button></div>
+</section></div><footer>Powered by WishKindle</footer></main></body></html>

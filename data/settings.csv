@@ -1,0 +1,2 @@
+"settings_id","base_currency","chf_per_eur","electricity_chf_kwh","labour_chf_h","overhead_chf_machine_h","default_failure_pct","selling_fee_pct","target_margin_pct","assumption_basis","shared_tooling_rate_mode","equipment_register"
+"DEMO-SETTINGS","CHF",".94",".30","30","1.2","5","3","30","","",""

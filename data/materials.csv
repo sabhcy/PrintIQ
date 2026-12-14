@@ -1,0 +1,5 @@
+"material_id","sku","brand","variant","colour","supplier","format","net_g","price_paid_unit","currency","purchase_date","historical_order_qty","delivery_allocation","costing_price_unit","price_basis","status"
+"DEMO-CYAN","","","PLA Basic","Cyan","","","1000","","CHF","","","","14","","in use"
+"DEMO-CHARCOAL","","","PLA Matte","Charcoal","","","1000","","CHF","","","","18","","new"
+"DEMO-WHITE","","","PLA Basic","White","","","1000","","CHF","","","","16","","new"
+"DEMO-RED","","","PLA Basic","Red","","","1000","","CHF","","","","15","","used fully"

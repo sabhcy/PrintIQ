@@ -1,0 +1,5 @@
+material_id,variant,colour,costing_price_unit,currency,net_g,status
+DEMO-CYAN,PLA Basic,Cyan,14,CHF,1000,in use
+DEMO-CHARCOAL,PLA Matte,Charcoal,18,CHF,1000,new
+DEMO-WHITE,PLA Basic,White,16,CHF,1000,new
+DEMO-RED,PLA Basic,Red,15,CHF,1000,used fully

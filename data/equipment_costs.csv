@@ -1,0 +1,2 @@
+"equipment_id","category","printer_id","scope","label","manufacturer","model","record_date","date_basis","amount_original","currency","delivery_allocation","source_or_status","allocation_policy","include_in_quote","allocation_hours","residual_value","useful_life_h","average_print_kw","expected_annual_h","annual_maintenance_chf","maintenance_rate_mode","operating_basis"
+"DEMO-PRINTER","printer","DEMO-PRINTER","","Example printer","","","","","1500","CHF","","","","true","","","","","","","",""

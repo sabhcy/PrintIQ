@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="description" content="Private PrintIQ browser preview for weight-based quote estimates."><title>PrintIQ | Quote preview</title><link rel="stylesheet" href="./style.css"><script defer src="./table-data.js"></script><script defer src="./folder.js"></script><script defer src="./calc.js"></script><script defer src="./app.js"></script></head>
+<body><header><strong>PrintIQ</strong><nav class="topnav" aria-label="Workspace"><a href="./" aria-current="page">New Quote</a><a href="./tables.html">Data &amp; Settings</a></nav><span>Private online workspace</span></header><main><div class="intro"><div><p class="eyebrow">NEW QUOTE</p><h1>Quote a new order</h1><p>Start with the printed weight and your filament mix.</p></div><button id="example" type="button">Load example</button></div>
+<p class="notice" id="quoteSourceNote"><strong>Private workspace.</strong> <a href="./tables.html">Import CSVs in Data &amp; Settings</a> to use your own data. Nothing is sent to a customer.</p>
+<div class="grid">
+<section><p class="eyebrow">01 / CAPTURE</p><h2>Product Details</h2>
+<p class="muted" id="revisionLabel" hidden></p><label>Product<input id="product" placeholder="e.g. Personalised keyring"></label>
+<div class="pair"><label>Quantity<input id="qty" type="number" min="1" step="1" value="1"></label><label>Unit weight (g)<input id="weight" type="number" min="0.001" step="any" placeholder="5"></label></div>
+<label id="printerWrap" hidden>Printer<select id="printer"></select></label><h3>Filament mix by weight</h3><p id="source" class="muted">Loading sample Materials CSV…</p><div id="mix"></div><button class="small" id="add" type="button">Add filament</button>
+<p id="mixStatus" class="muted" aria-live="polite"></p>
+<details><summary>Use your own Materials CSV</summary><label>Load CSV locally<input id="csv" type="file" accept=".csv,text/csv"></label><label>CHF per EUR<input id="fx" type="number" value=".94" min=".001" step=".001"></label><p class="muted">The file stays in this browser. Only priced rows marked In use or New appear.</p><p id="csvStatus" class="muted" aria-live="polite"></p></details>
+<label class="check"><input id="ship" type="checkbox">Shipping needed</label><label id="shipField" hidden>Estimated postage (CHF)<input id="post" type="number" min="0" step=".01" placeholder="Enter postage"></label>
+</section>
+<section><p class="eyebrow">02 / ESTIMATE</p><h2>Consumables &amp; Effort</h2>
+<div id="grams" class="readout" aria-live="polite"></div><p class="muted">Net printed weight. Excludes purge, supports and other waste.</p>
+<label>Machine hours / order<input id="hours" type="number" min=".01" step="any" placeholder="Enter estimated hours"></label>
+<details><summary>Design, handling and packaging</summary>
+<label>Design minutes / order<input id="design" type="number" value="0" min="0" step="any"></label><label>Prep minutes / order<input id="prep" type="number" value="0" min="0" step="any"></label><label>Finishing minutes / unit<input id="finish" type="number" value="0" min="0" step="any"></label><label>Packing minutes / order<input id="pack" type="number" value="0" min="0" step="any"></label><label>Packaging &amp; components (CHF/unit)<input id="supplies" type="number" value="0" min="0" step="any"></label></details>
+</section>
+<section><p class="eyebrow">03 / COST</p><h2>Cost Estimates</h2><div id="costSummary" class="totals-stack" aria-live="polite"></div><h3 class="cost-caption">Cost breakdown</h3><div id="cost"></div>
+<details><summary>Review pricing rates</summary>
+<label>Printer, maintenance &amp; overhead (CHF/hour)<input id="machineRate" type="number" value="2.01" min="0" step="any"></label>
+<label>Average printer power (kW)<input id="powerKw" type="number" value="0.30" min="0" step="any"></label>
+<label>Electricity tariff (CHF/kWh)<input id="electricityRate" type="number" value="0.30" min="0" step="any"></label>
+<label>Labour (CHF/hour)<input id="labourRate" type="number" value="30" min="0" step=".01"></label>
+<label>Expected reprints (%)<input id="loss" type="number" value="5" min="0" max="99.99" step=".01"></label><p class="muted">Rates start from your workspace tables, or from labeled samples if you haven’t imported them.</p></details>
+</section>
+<section><p class="eyebrow">04 / PRICE</p><h2>Selling Price</h2><div id="quote" class="totals-stack" aria-live="polite"></div><label>Target margin after fees (%)<input id="margin" type="number" value="30" min="0" max="99.99" step=".01"></label>
+<details><summary>Payment fees</summary><label>Fees (%)<input id="fee" type="number" min="0" max="99.99" step=".01" value="3"></label></details>
+<details id="offerControls"><summary>Use an agreed price (optional)</summary><p class="muted">Use this only if you want a different price from the suggestion. It does not change the production cost.</p><label>Agreed price per unit (CHF)<input id="offerUnit" type="number" min="0" step=".01" placeholder="Use calculated price"></label><label>Override applies to<select id="offerFor"><option value="pickup">Without shipping</option><option value="shipping">With shipping</option></select></label></details>
+<div class="approval"><details><summary>Saving as: <span id="quoteKindLabel">Demo estimate</span></summary><label>Save as<select id="quoteKind"><option value="synthetic">Demo estimate</option><option value="actual">Business estimate</option></select></label><p class="muted">Demo keeps test records separate. Choose Business for a real order.</p></details><label class="check"><input id="review" type="checkbox">I reviewed the inputs, effort and costs</label><button type="button" class="solid" id="saveQuote" disabled>Approve &amp; save quote</button><p id="saveStatus" class="muted" aria-live="polite"></p><a id="openSaved" href="./tables.html?table=jobs" hidden>Open in Print Jobs</a><p class="muted">Saving is internal only. Nothing is sent.</p></div></section>
+</div><footer>Powered by WishKindle</footer></main></body></html>

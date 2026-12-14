@@ -1,0 +1,7 @@
+dist/
+.openai/hosting.json
+.env
+.env.*
+private-data/
+*.zip
+.DS_Store
