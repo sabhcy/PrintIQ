@@ -2,19 +2,30 @@
 
 **A quoting workbench for small-batch 3D printing, built for WishKindle.**
 
-## Why I built it
+## Background
 
-How much should I quote for 20 personalised keyrings? Knowing the filament cost is a start, but the price also needs to cover machine time, electricity, labour, packaging and the possibility of reprints. If the customer wants delivery, I also need to see what postage changes.
+WishKindle is a design studio in Zug that makes personalised gifts and small-batch products. With 3D printing, a customer’s idea can become anything from a single keepsake to a batch of custom keyrings. Even similar-looking orders can differ in how much material, machine time and hands-on work they need.
 
-I built PrintIQ for that decision. It turns the details of one order into a cost breakdown and a suggested selling price in CHF. I can try a different quantity, filament mix or target margin on the same screen, then save the version I’ve reviewed. This was my Week 1, Path C project for The Gen Academy’s *Mastering Agentic AI* course.
+## The need and challenge
 
-## What the app does
+WishKindle needs a consistent way to turn a custom request into a quote. Pricing from filament alone misses electricity, printer costs, labour, packaging and potential reprints. Delivery adds a separate cost. The challenge is to account for those costs without making each quote a spreadsheet exercise, and to keep a record of the assumptions behind the price.
 
-- **New Quote:** Four columns take an order from product details to material and effort estimates, cost breakdown and selling price. Choose eligible filaments, enter expected weight and print time, and see electricity separately from other machine costs. Compare order totals and per-unit prices with and without shipping. Shipped totals stay pending until you enter postage. You can also enter an agreed selling price.
-- **Data & Settings:** Manage materials, equipment, print jobs and calculation settings. Import or download CSVs and mark filaments as **In use**, **New** or **Used fully**. Only the first two appear in the quote picker.
-- **Review before saving:** Approving a quote saves a read-only snapshot in Print Jobs, including the inputs and rates used. Later edits to the material list won’t change an approved quote. Saving doesn’t send anything to the customer.
+## The solution
 
-**Example:** For 20 keyrings at 5 g each, a 70/30 split gives 70 g and 30 g of the two filaments. Enter the estimated print hours to factor in machine and electricity costs. Add postage only if you want a shipped option. PrintIQ doesn’t estimate purge waste or look up carrier rates.
+PrintIQ takes an order from product details to an estimated cost and suggested selling price in CHF. It has two screens:
+
+- **New Quote:** Choose available filaments, estimate material usage and print time, and see an itemised cost breakdown with electricity shown separately. Compare order totals and per-unit prices for pickup and shipping. Try a different quantity, material mix or margin before saving, or enter an agreed selling price.
+- **Data & Settings:** Maintain materials, equipment, print jobs and costing settings through CSV import and export. Only filaments marked **In use** or **New** appear in the quote picker.
+
+Once reviewed, a quote can be approved and saved as a read-only record in Print Jobs, including the inputs and rates used. Nothing is sent to the customer.
+
+**Example:** For 20 keyrings at 5 g each, a 70/30 mix needs 70 g of one filament and 30 g of the other. Enter print hours to estimate machine and electricity costs. If delivery is needed, enter postage to see the shipped price alongside the pickup price.
+
+## How it can help WishKindle grow
+
+Using the same costing method for a one-off gift and a larger batch makes it easier to compare options, spot costs that would otherwise be missed, and explain why prices differ. Saved quotes give WishKindle a reference when customers reorder or material prices change. Over time, those records could help the studio refine its estimates by comparing quoted costs with actual production costs. That comparison is a future opportunity, not a feature in the current app.
+
+*Course context: The Gen Academy’s Mastering Agentic AI, Week 1 (Path C).*
 
 ## Where to start in this repository
 
